@@ -1,6 +1,6 @@
 # Hi, I'm Aysel Paşayeva 👋
 
-### Information Security Student | Cybersecurity Enthusiast
+### Information Security Student | Cybersecurity Enthusiast |Azerbaijan State Oil and Industry University
 
 ---
 
